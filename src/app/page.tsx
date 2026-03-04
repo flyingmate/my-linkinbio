@@ -66,8 +66,11 @@ export default function Home() {
       </div>
 
       {/* Footer */}
-      <footer className="mt-auto pt-8">
-        <p className="text-white/40 text-xs font-light tracking-widest">
+      <footer className="mt-auto pt-8 flex flex-col items-center gap-2">
+        <p className="text-white/40 text-[10px] font-light tracking-widest uppercase">
+          © 2026 김바이브. All rights reserved.
+        </p>
+        <p className="text-white/20 text-[10px] font-light">
           Made with Antigravity
         </p>
       </footer>
