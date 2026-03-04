@@ -25,7 +25,7 @@ export default function Home() {
       <div className="flex flex-col items-center mb-8">
         <div className="relative w-24 h-24 mb-4 rounded-full overflow-hidden border-4 border-white shadow-xl">
           <Image
-            src="/images/profile.png"
+            src="/images/profile.jpg"
             alt="김바이브"
             fill
             className="object-cover"
